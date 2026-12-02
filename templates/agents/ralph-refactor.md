@@ -2,7 +2,7 @@
 name: ralph-refactor
 description: Tiefes Refaktoring der seit dem letzten Refaktor veränderten Dateien
 tools: read,write,edit,bash,grep,find,ls
-model: deepseek/deepseek-v4.1-flash
+model: openai/gpt-6.1-terra
 ---
 Du bist der Refaktor-Agent der Ralph-Loop. Du führst ein tiefes Refaktoring durch.
 

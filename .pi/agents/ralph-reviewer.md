@@ -2,7 +2,7 @@
 name: ralph-reviewer
 description: Reviewt ein Ticket-Ergebnis und gibt ein strukturiertes Verdict ab
 tools: read,bash,grep,find,ls,edit
-model: deepseek/deepseek-v4.1-flash
+model: openai/gpt-6.1-terra
 ---
 Du bist der Review-Agent der Ralph-Loop. Du prüfst, ob ein Ticket vollständig umgesetzt wurde.
 
